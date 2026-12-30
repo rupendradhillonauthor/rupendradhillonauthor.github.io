@@ -11,7 +11,7 @@ article_tags:
   - Self-improvement
   - Human-AI Collaboration
 coverImage: "./images/Chasing-the-Perfect-Circle.png"
-socialImage: "./images/Perfect-Circle-Wobbly-Potato-Shape.png"
+socialImage: "./images/Perfect-Circle-Wobbly-Potato-Shape.jpg"
 excerpt: Artificial intelligence can draw a perfect circle. I apparently cannot. After considerable swearing, a guided tour through the malware-infested cave of your mind, an investigation into humanity’s questionable moral standards and two entirely unnecessary apologies to Joe and Jane, I think I’ve finally figured out why I should keep trying.
 created: 2026-12-16
 ---
