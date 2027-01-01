@@ -1,7 +1,7 @@
 ---
 title: Future of Art - Drawing f**king circles in the age of AI
 publication: field-readings
-status: ready
+status: Published
 date: 2026-12-30
 category: Art
 article_tags:
@@ -27,7 +27,13 @@ First one. Art. You've been doing this forever and now you secretly know in your
 
 FUCK!!!! ... You say to yourself. And to everyone around you.
 
-Then I see this video of an editor creating a YouTube video where they claim to tell you how they know you use AI in your writing. They bring in the big news about authors getting their contracts terminated when publishing houses find out they are using AI to write their books. And how do they find that out in the first place ? My guess.... probably by using AI itself. Then the video goes to quote mechanisms other authors (who have already been accused of using AI) have used to be able to prove they were not using AI (e.g. their notes, different draft versions, etc.) only to say that well... these methods (keeping receipts) are pretty much useless moving forward because these multiple versions can in fact be used by AI to create the final version. And then the video suggests another simple mechanism of the editor just talking to the person/writer since that could be the final litmus test. Well I hope that this method works for separating writers who have not used AI from those who have. My gut feeling says something else though...
+*"FUCK!!!!"* ... I say right along with you... **in my mind**.... *"...sigh... this is where I need to start from !??? crap* >.<😖 *Trying to calm someone who is on the brink of losing their mind !!! Really !!!??? I really don't think it's a good idea to start with an 'I understand your frustration'"...*
+
+*"ok... how do I do this... let me think for a second..."*
+
+*"alright.."*
+
+A short while ago I remember seeing this video of an editor creating a YouTube video where they claim to tell you how they know you use AI in your writing. They bring in the big news about authors getting their contracts terminated when publishing houses find out they are using AI to write their books. And how do they find that out in the first place ? My guess.... probably by using AI itself. Then the video goes to quote mechanisms other authors (who have already been accused of using AI) have used to be able to prove they were not using AI (e.g. their notes, different draft versions, etc.) only to say that well... these methods (keeping receipts) are pretty much useless moving forward because these multiple versions can in fact be used by AI to create the final version. And then the video suggests another simple mechanism of the editor just talking to the person/writer since that could be the final litmus test. Well I hope that this method works for separating writers who have not used AI from those who have. My gut feeling says something else though...
 
 "So what's your point genius... ????", You ask.
 
@@ -128,7 +134,15 @@ FYI: You are not being an artist (to your own mind or heart), you are running a 
 
 And the nature of business is that it has competitors and the competitors who have optimized the process of making the product in the best "sellable quality" (might not be best quality) win the biggest volume.
 
-... AND... YOU DONT LIKE THIS AT ALL ... FUCK. THIS. SHIT. !!!
+... AND... YOU DONT LIKE THIS AT ALL 😡... FUCK. THIS. SHIT. !!! 🤬
+
+>  ON REPEAT.
+>	
+> IN YOUR MIND.
+
+Over and over and over and over and over and ove..
+
+ok... stay with me, mi amigo...
 
 Calm
 
@@ -224,29 +238,9 @@ But then you look around in your cave of memory videos and find one that makes y
 
 "...but if I use AI then the editors will just reject my work because I used AI"
 
-let's talk about it... because I've been holding this FOR A WHILE NOW !!! 🤬
+let's talk about it... but you know what... it aint pretty... but.. we need to talk about it.
 
-Calm
-
-Calm
-
-...
-
-Breathe (... argh... 😖)
-
-...
-
-Calm
-
-...
-
-Give me a sec... need to calm my breath...
-
-...
-
-ok
-
-...
+So... let's talk.
 
 How many of us have told a child (or at least agree in principle) that telling a lie is a bad thing...
 
